@@ -1,0 +1,17 @@
+out/
+test-out/
+dist/
+installer/
+manifest.txt
+data/encrypted_records.txt
+
+# never publish secrets or encrypted data
+*.stxkey
+*.stxt
+
+# IDE / OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
